@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-04-29T05:16:46.302136Z",
+  "source_domain": "FD001",
+  "target_domain": "FD002",
+  "window_size": 30,
+  "feature_count": 24,
+  "features": [
+    "setting_1",
+    "setting_2",
+    "setting_3",
+    "s_1",
+    "s_2",
+    "s_3",
+    "s_4",
+    "s_5",
+    "s_6",
+    "s_7",
+    "s_8",
+    "s_9",
+    "s_10",
+    "s_11",
+    "s_12",
+    "s_13",
+    "s_14",
+    "s_15",
+    "s_16",
+    "s_17",
+    "s_18",
+    "s_19",
+    "s_20",
+    "s_21"
+  ],
+  "model_file": "artifacts\\deployment\\rul_lstm_fd001.pt",
+  "scaler_file": "artifacts\\deployment\\feature_scaler.pkl",
+  "fd001_metrics": {
+    "rmse": 15.873685527057479,
+    "mae": 11.464097023010254
+  },
+  "fd002_metrics": {
+    "rmse": 45.3724361147203,
+    "mae": 39.023948669433594
+  },
+  "notes": "FD002 error is higher due to domain shift; retraining/adaptation recommended before production."
+}

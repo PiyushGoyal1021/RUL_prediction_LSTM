@@ -1,0 +1,21 @@
+unit_id,actual_rul,predicted_rul,abs_error,uncertainty_proxy,recommended_action,planned_action_cost,estimated_saving_vs_reactive,priority_rank
+34,7.0,7.0091147,0.009114742,0.009114742,Immediate inspection,45000,75000,1
+68,8.0,8.449713,0.44971275,0.44971275,Immediate inspection,45000,75000,1
+31,8.0,9.816701,1.8167009,1.8167009,Immediate inspection,45000,75000,1
+76,10.0,9.925363,0.07463741,0.07463741,Immediate inspection,45000,75000,1
+42,10.0,10.953278,0.9532776,0.9532776,Immediate inspection,45000,75000,1
+81,8.0,11.506155,3.506155,3.506155,Immediate inspection,45000,75000,1
+82,9.0,12.023845,3.0238447,3.0238447,Immediate inspection,45000,75000,1
+66,14.0,15.145988,1.1459885,1.1459885,Immediate inspection,45000,75000,1
+35,11.0,16.35185,5.3518505,5.3518505,Immediate inspection,45000,75000,1
+49,21.0,19.089241,1.910759,1.910759,Immediate inspection,45000,75000,1
+61,21.0,19.415707,1.5842934,1.5842934,Immediate inspection,45000,75000,1
+100,20.0,19.64515,0.35485077,0.35485077,Immediate inspection,45000,75000,1
+3,69.0,45.98444,23.01556,23.01556,Priority review due to high uncertainty,35000,85000,2
+93,85.0,59.46408,25.53592,25.53592,Priority review due to high uncertainty,35000,85000,2
+11,97.0,69.50168,27.498322,27.498322,Priority review due to high uncertainty,35000,85000,2
+38,50.0,71.05215,21.052147,21.052147,Priority review due to high uncertainty,35000,85000,2
+10,96.0,72.1475,23.8525,23.8525,Priority review due to high uncertainty,35000,85000,2
+30,115.0,75.55009,39.449913,39.449913,Priority review due to high uncertainty,35000,85000,2
+84,58.0,78.87964,20.879639,20.879639,Priority review due to high uncertainty,35000,85000,2
+12,124.0,82.99598,41.00402,41.00402,Priority review due to high uncertainty,35000,85000,2

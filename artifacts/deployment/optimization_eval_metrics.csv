@@ -1,0 +1,3 @@
+model,path,rmse,mae,subset,delta_rmse_vs_baseline,delta_mae_vs_baseline
+baseline,artifacts\deployment\rul_lstm_fd001.pt,16.474660873413086,12.06840705871582,FD001,0.0,0.0
+baseline,artifacts\deployment\rul_lstm_fd001.pt,56.93211364746094,45.448970794677734,FD002,0.0,0.0
